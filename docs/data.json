@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:39:59.759940+00:00",
+  "generated_at": "2026-11-29T18:59:04.126893+00:00",
   "devops": [],
   "devsecops": [
     {
@@ -152,20 +152,6 @@
       "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
       "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
       "published": "2026-11-28T13:38:11+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "link": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "published": "2026-11-27T14:59:30+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "link": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "published": "2026-11-27T11:18:20+05:30"
     }
   ],
   "meetups": [],
