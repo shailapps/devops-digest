@@ -1,12 +1,103 @@
 {
-  "generated_at": "2026-11-30T23:54:22.109216+00:00",
+  "generated_at": "2026-12-02T08:27:32.436859+00:00",
   "devops": [
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Google Cloud Next 2027 registration is officially open",
+      "link": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open/",
+      "published": "2026-12-01T18:30:00+00:00"
+    },
+    {
+      "source": "Kubernetes Blog",
+      "category": "Cloud Native",
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "published": "2026-12-01T10:00:00-08:00"
+    },
+    {
+      "source": "AWS Blog",
+      "category": "Cloud",
+      "title": "AWS builds for more ambitious agents",
+      "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+      "published": "2026-12-01T17:52:24+00:00"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
+      "link": "https://azure.microsoft.com/updates?id=582081",
+      "published": "2026-12-01T17:26:20+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
+      "link": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
+      "published": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "From borderless data to borderless context: context engineering for cross-cloud agents",
+      "link": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/",
+      "published": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
+      "link": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
+      "published": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
+      "link": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/",
+      "published": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Bridge app-to-network diagnostics with Network Services Monitoring",
+      "link": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
+      "published": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "source": "AWS Blog",
+      "category": "Cloud",
+      "title": "AWS is making a higher standard of security possible",
+      "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+      "published": "2026-12-01T16:32:44+00:00"
+    },
+    {
+      "source": "Docker Blog",
+      "category": "Cloud Native",
+      "title": "Announcing Docker VMM GA",
+      "link": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+      "published": "2026-12-01T14:07:23+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "Building secure AI agent infrastructure with OpenShell",
+      "link": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
+      "published": "2026-12-01T10:00:00+00:00"
+    },
     {
       "source": "Google Cloud Blog",
       "category": "Cloud",
       "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
       "link": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
       "published": "2026-12-01T03:44:00+00:00"
+    },
+    {
+      "source": "AWS Blog",
+      "category": "Cloud",
+      "title": "AWS builds new paths from idea to app for developers",
+      "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "published": "2026-12-01T03:30:48+00:00"
     },
     {
       "source": "Azure Updates",
@@ -56,34 +147,6 @@
       "title": "What\u2019s new in AI infrastructure and orchestration in November",
       "link": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
       "published": "2026-11-30T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Govern AI agents on GKE: a deep dive into Gemini platform agent governance",
-      "link": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
-      "published": "2026-11-30T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense",
-      "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/",
-      "published": "2026-11-30T16:00:00+00:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "Leaving vSphere behind: Rebuilding a 2,500-VM test lab on KubeVirt with KubeVirtBMC",
-      "link": "https://www.cncf.io/blog/2026/11/30/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/",
-      "published": "2026-11-30T12:30:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
-      "link": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
-      "published": "2026-11-30T08:00:00+00:00"
     }
   ],
   "devsecops": [
@@ -208,44 +271,60 @@
       "date_only": true
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-132224 \u2014 Optimizely Web Experimentation: Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-      "published": "2026-11-24T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "published": "2026-12-01T22:01:45+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-131914 \u2014 Idunno AntiCsrf: Idunno AntiCsrf Deserialization of Untrusted Data Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
-      "published": "2026-11-24T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "published": "2026-12-01T21:10:23+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-132165 \u2014 Drupal Core: Drupal Core Remote Code Execution Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-      "published": "2026-11-24T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "published": "2026-12-01T18:06:27+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-133968 \u2014 Project MONAI MONAI Label: Project MONAI MONAI Label Path Traversal Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-      "published": "2026-11-23T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "published": "2026-12-01T11:50:22+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-134624 \u2014 N-able MailAssure: N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134624",
-      "published": "2026-11-23T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "published": "2026-12-01T10:40:24+05:30"
+    },
+    {
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "Stop Malicious Dependencies Before they Execute: Evo Dependency Firewall is Launching to Open Preview",
+      "link": "https://snyk.io/blog/evo-dependency-firewall-open-preview/",
+      "published": "2026-12-01T05:00:00+00:00"
+    },
+    {
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "Snyk Named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Application Security Testing (AST)",
+      "link": "https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/",
+      "published": "2026-12-01T04:00:00+00:00"
+    },
+    {
+      "source": "GitHub Security Blog",
+      "category": "Supply Chain",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "published": "2026-11-30T17:30:00+00:00"
     },
     {
       "source": "The Hacker News",
@@ -265,7 +344,7 @@
       "source": "GitHub Security Blog",
       "category": "Supply Chain",
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "link": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "published": "2026-11-30T16:00:00+00:00"
     },
     {
@@ -288,13 +367,6 @@
       "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
       "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
       "published": "2026-11-30T14:21:11+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "published": "2026-11-30T11:16:07+05:30"
     }
   ],
   "meetups": [],
