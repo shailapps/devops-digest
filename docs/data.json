@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-02T08:27:32.436859+00:00",
+  "generated_at": "2026-12-03T13:05:24.831254+00:00",
   "devops": [
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
+      "link": "https://www.cncf.io/blog/2026/12/03/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/",
+      "published": "2026-12-03T12:30:00+00:00"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance",
+      "link": "https://azure.microsoft.com/updates?id=582395",
+      "published": "2026-12-02T17:19:07+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
+      "link": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
+      "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
+      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
+      "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Announcing Conversational Analytics for Bigtable and Firestore",
+      "link": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
+      "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "How Confidential Agents can help you achieve continuous compliance",
+      "link": "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/",
+      "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "How Google Cloud partners build live Gemini demos in under 15 minutes",
+      "link": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/",
+      "published": "2026-12-02T17:00:00+00:00"
+    },
+    {
+      "source": "AWS Blog",
+      "category": "Cloud",
+      "title": "AWS helps agents do more with your data",
+      "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+      "published": "2026-12-02T16:31:02+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
+      "link": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
+      "published": "2026-12-02T14:00:00+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead",
+      "link": "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/",
+      "published": "2026-12-02T12:00:00+00:00"
+    },
     {
       "source": "Google Cloud Blog",
       "category": "Cloud",
@@ -37,34 +107,6 @@
       "published": "2026-12-01T17:00:00+00:00"
     },
     {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "From borderless data to borderless context: context engineering for cross-cloud agents",
-      "link": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/",
-      "published": "2026-12-01T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
-      "link": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
-      "published": "2026-12-01T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
-      "link": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/",
-      "published": "2026-12-01T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Bridge app-to-network diagnostics with Network Services Monitoring",
-      "link": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/",
-      "published": "2026-12-01T17:00:00+00:00"
-    },
-    {
       "source": "AWS Blog",
       "category": "Cloud",
       "title": "AWS is making a higher standard of security possible",
@@ -77,76 +119,6 @@
       "title": "Announcing Docker VMM GA",
       "link": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
       "published": "2026-12-01T14:07:23+00:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "Building secure AI agent infrastructure with OpenShell",
-      "link": "https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/",
-      "published": "2026-12-01T10:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
-      "link": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
-      "published": "2026-12-01T03:44:00+00:00"
-    },
-    {
-      "source": "AWS Blog",
-      "category": "Cloud",
-      "title": "AWS builds new paths from idea to app for developers",
-      "link": "https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers/",
-      "published": "2026-12-01T03:30:48+00:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "[In preview] Public Preview: PITR Immutability",
-      "link": "https://azure.microsoft.com/updates?id=582185",
-      "published": "2026-11-30T22:16:45+00:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno",
-      "link": "https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/",
-      "published": "2026-11-30T21:25:45+00:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
-      "link": "https://azure.microsoft.com/updates?id=582195",
-      "published": "2026-11-30T21:03:47+00:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 \u2013 Azure Database for MySQL",
-      "link": "https://azure.microsoft.com/updates?id=582067",
-      "published": "2026-11-30T19:59:11+00:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "[In preview] Public Preview: IPv6 support for Azure Storage",
-      "link": "https://azure.microsoft.com/updates?id=582247",
-      "published": "2026-11-30T19:57:41+00:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
-      "link": "https://azure.microsoft.com/updates?id=582307",
-      "published": "2026-11-30T17:41:29+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "What\u2019s new in AI infrastructure and orchestration in November",
-      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
-      "published": "2026-11-30T17:00:00+00:00"
     }
   ],
   "devsecops": [
@@ -191,84 +163,67 @@
       "date_only": true
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-103406 \u2014 Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router: Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router OS Command Injection Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
-      "published": "2026-11-25T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "published": "2026-12-03T15:03:45+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-133469 \u2014 Vates Xen Orchestra: Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133469",
-      "published": "2026-11-25T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "published": "2026-12-03T14:26:46+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2025-41450 \u2014 Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-41450",
-      "published": "2026-11-25T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "published": "2026-12-03T12:14:42+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2023-25914 \u2014 Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
-      "published": "2026-11-25T12:00:00+00:00",
-      "date_only": true
+      "source": "GitHub Security Blog",
+      "category": "Supply Chain",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "published": "2026-12-02T18:30:34+00:00"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2023-25915 \u2014 Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
-      "published": "2026-11-25T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "published": "2026-12-02T21:00:43+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-133324 \u2014 Mitel MiCollab: Mitel MiCollab Not Failing Securely Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133324",
-      "published": "2026-11-25T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "published": "2026-12-02T20:27:04+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-133275 \u2014 Mitel MiCollab: Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133275",
-      "published": "2026-11-25T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "published": "2026-12-02T19:00:23+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-133311 \u2014 Mitel MiCollab: Mitel MiCollab Weak Authentication Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133311",
-      "published": "2026-11-25T12:00:00+00:00",
-      "date_only": true
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "Django4shell (CVE 2026 124827) Why GeoDjango Apps Patched In August Still Need An Update",
+      "link": "https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/",
+      "published": "2026-12-02T04:00:00+00:00"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-133303 \u2014 Mitel MiCollab: Mitel MiCollab XML Injection Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
-      "published": "2026-11-25T12:00:00+00:00",
-      "date_only": true
-    },
-    {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-133323 \u2014 Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
-      "published": "2026-11-25T12:00:00+00:00",
-      "date_only": true
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "CISA Just Warned About Agentic Offensive Frameworks: Here's What It Takes To Run One Safely",
+      "link": "https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/",
+      "published": "2026-12-02T00:00:00+00:00"
     },
     {
       "source": "The Hacker News",
@@ -283,90 +238,6 @@
       "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
       "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
       "published": "2026-12-01T21:10:23+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-      "published": "2026-12-01T18:06:27+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-      "published": "2026-12-01T11:50:22+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-      "published": "2026-12-01T10:40:24+05:30"
-    },
-    {
-      "source": "Snyk",
-      "category": "AppSec",
-      "title": "Stop Malicious Dependencies Before they Execute: Evo Dependency Firewall is Launching to Open Preview",
-      "link": "https://snyk.io/blog/evo-dependency-firewall-open-preview/",
-      "published": "2026-12-01T05:00:00+00:00"
-    },
-    {
-      "source": "Snyk",
-      "category": "AppSec",
-      "title": "Snyk Named a Leader in the 2026 Gartner\u00ae Magic Quadrant\u2122 for Application Security Testing (AST)",
-      "link": "https://snyk.io/blog/snyk-named-leader-2026-gartner-magic-quadrant-application-security-testing/",
-      "published": "2026-12-01T04:00:00+00:00"
-    },
-    {
-      "source": "GitHub Security Blog",
-      "category": "Supply Chain",
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "published": "2026-11-30T17:30:00+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "published": "2026-11-30T21:32:56+05:30"
-    },
-    {
-      "source": "Aqua Security",
-      "category": "Cloud & Container",
-      "title": "What Do ARTEX Attacks Reveal About the Need for Runtime Security?",
-      "link": "https://www.aquasec.com/blog/artex-runtime-security-ai-attacks/",
-      "published": "2026-11-30T16:00:41+00:00"
-    },
-    {
-      "source": "GitHub Security Blog",
-      "category": "Supply Chain",
-      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "link": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-      "published": "2026-11-30T16:00:00+00:00"
-    },
-    {
-      "source": "OpenSSF",
-      "category": "Supply Chain",
-      "title": "OpenSSF Newsletter \u2013 November 2026",
-      "link": "https://openssf.org/newsletter/2026/11/30/openssf-newsletter-november-2026/",
-      "published": "2026-11-30T13:00:30+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
-      "link": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
-      "published": "2026-11-30T17:34:14+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "link": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-      "published": "2026-11-30T14:21:11+05:30"
     }
   ],
   "meetups": [],
