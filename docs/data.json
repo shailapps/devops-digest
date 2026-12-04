@@ -1,127 +1,131 @@
 {
-  "generated_at": "2026-12-03T13:05:24.831254+00:00",
+  "generated_at": "2026-12-04T19:35:17.629405+00:00",
   "devops": [
+    {
+      "source": "Docker Blog",
+      "category": "Cloud Native",
+      "title": "Docker and the move to post-quantum cryptography",
+      "link": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+      "published": "2026-12-04T18:07:50+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "published": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "A guide to improve your brand safety",
+      "link": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/",
+      "published": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+      "link": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+      "published": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+      "link": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
+      "published": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "What\u2019s new with Google Cloud",
+      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "published": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "CRI-O ended support for container-level restore",
+      "link": "https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/",
+      "published": "2026-12-04T12:30:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+      "link": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+      "published": "2026-12-03T23:55:00+00:00"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
+      "link": "https://azure.microsoft.com/updates?id=582734",
+      "published": "2026-12-03T19:21:32+00:00"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+      "link": "https://azure.microsoft.com/updates?id=582683",
+      "published": "2026-12-03T17:00:34+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "How state health agencies can tackle complex workflows with Gemini",
+      "link": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
+      "published": "2026-12-03T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Prescribing innovation: Lessons from Myralis\u2019 AI journey with Cortex Framework",
+      "link": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
+      "published": "2026-12-03T17:00:00+00:00"
+    },
     {
       "source": "CNCF Blog",
       "category": "Cloud Native",
       "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
-      "link": "https://www.cncf.io/blog/2026/12/03/leaving-vsphere-behind-rebuilding-a-2500-vm-test-lab-on-kubevirt-with-kubevirtbmc/",
+      "link": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/",
       "published": "2026-12-03T12:30:00+00:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance",
-      "link": "https://azure.microsoft.com/updates?id=582395",
-      "published": "2026-12-02T17:19:07+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Built for enterprise reliability: Inside Google's self-healing global network for the AI era",
-      "link": "https://cloud.google.com/blog/products/networking/inside-googles-self-healing-global-network-for-the-ai-era/",
-      "published": "2026-12-02T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "How Google Cloud uses AI to diagnose and repair data center hardware faster",
-      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/",
-      "published": "2026-12-02T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Announcing Conversational Analytics for Bigtable and Firestore",
-      "link": "https://cloud.google.com/blog/products/databases/conversational-analytics-for-bigtable--firestore-on-google-cloud/",
-      "published": "2026-12-02T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "How Confidential Agents can help you achieve continuous compliance",
-      "link": "https://cloud.google.com/blog/products/identity-security/how-confidential-agents-can-help-you-achieve-continuous-compliance/",
-      "published": "2026-12-02T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "How Google Cloud partners build live Gemini demos in under 15 minutes",
-      "link": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/",
-      "published": "2026-12-02T17:00:00+00:00"
-    },
-    {
-      "source": "AWS Blog",
-      "category": "Cloud",
-      "title": "AWS helps agents do more with your data",
-      "link": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
-      "published": "2026-12-02T16:31:02+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Google achieves approval for NATO restricted workloads across cloud and AI services",
-      "link": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/",
-      "published": "2026-12-02T14:00:00+00:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead",
-      "link": "https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/",
-      "published": "2026-12-02T12:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Google Cloud Next 2027 registration is officially open",
-      "link": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open/",
-      "published": "2026-12-01T18:30:00+00:00"
-    },
-    {
-      "source": "Kubernetes Blog",
-      "category": "Cloud Native",
-      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
-      "link": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
-      "published": "2026-12-01T10:00:00-08:00"
-    },
-    {
-      "source": "AWS Blog",
-      "category": "Cloud",
-      "title": "AWS builds for more ambitious agents",
-      "link": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
-      "published": "2026-12-01T17:52:24+00:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
-      "link": "https://azure.microsoft.com/updates?id=582081",
-      "published": "2026-12-01T17:26:20+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
-      "link": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
-      "published": "2026-12-01T17:00:00+00:00"
-    },
-    {
-      "source": "AWS Blog",
-      "category": "Cloud",
-      "title": "AWS is making a higher standard of security possible",
-      "link": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
-      "published": "2026-12-01T16:32:44+00:00"
-    },
-    {
-      "source": "Docker Blog",
-      "category": "Cloud Native",
-      "title": "Announcing Docker VMM GA",
-      "link": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
-      "published": "2026-12-01T14:07:23+00:00"
     }
   ],
   "devsecops": [
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-139934 \u2014 Microsoft Azure API Management (APIM): Microsoft Azure API Management Incorrect Authorization Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+      "published": "2026-12-04T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-80325 \u2014 Ping Identity PingIDM: Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+      "published": "2026-12-04T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-80326 \u2014 Ping Identity PingIDM: Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+      "published": "2026-12-04T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-87887 \u2014 Acronis Acronis Backup: Acronis Acronis Backup Incorrect Authorization Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+      "published": "2026-12-03T12:00:00+00:00",
+      "date_only": true
+    },
     {
       "source": "CISA KEV",
       "category": "Actively Exploited",
@@ -163,6 +167,83 @@
       "date_only": true
     },
     {
+      "source": "Aqua Security",
+      "category": "Cloud & Container",
+      "title": "How Can Aqua Assist Help You Find Product Guidance and Open Support Cases?",
+      "link": "https://www.aquasec.com/blog/how-can-aqua-assist-help-you-find-product-guidance-and-open-support-cases/",
+      "published": "2026-12-04T14:34:28+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "published": "2026-12-04T17:32:04+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "published": "2026-12-04T17:06:14+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "published": "2026-12-04T16:31:47+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "published": "2026-12-04T12:38:57+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "published": "2026-12-04T09:49:14+05:30"
+    },
+    {
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "NSA Advises Inventorying Your Cryptography First: Here's How to Start Today",
+      "link": "https://snyk.io/blog/nsa-post-quantum-cryptography-inventory-cbom/",
+      "published": "2026-12-04T04:00:00+00:00"
+    },
+    {
+      "source": "Sysdig",
+      "category": "Cloud & Container",
+      "title": "Security briefing: November 2026",
+      "link": "https://webflow.sysdig.com/blog/security-briefing-november-2026",
+      "published": "2026-12-04T00:00:00+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "published": "2026-12-03T23:53:43+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "published": "2026-12-03T22:54:41+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "published": "2026-12-03T22:34:49+05:30"
+    },
+    {
       "source": "The Hacker News",
       "category": "Threats",
       "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
@@ -184,60 +265,11 @@
       "published": "2026-12-03T12:14:42+05:30"
     },
     {
-      "source": "GitHub Security Blog",
-      "category": "Supply Chain",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "link": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "published": "2026-12-02T18:30:34+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
-      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
-      "published": "2026-12-02T21:00:43+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
-      "published": "2026-12-02T20:27:04+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "published": "2026-12-02T19:00:23+05:30"
-    },
-    {
-      "source": "Snyk",
-      "category": "AppSec",
-      "title": "Django4shell (CVE 2026 124827) Why GeoDjango Apps Patched In August Still Need An Update",
-      "link": "https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/",
-      "published": "2026-12-02T04:00:00+00:00"
-    },
-    {
-      "source": "Snyk",
-      "category": "AppSec",
-      "title": "CISA Just Warned About Agentic Offensive Frameworks: Here's What It Takes To Run One Safely",
-      "link": "https://snyk.io/blog/agentic-offensive-frameworks-ai-pentester-safety/",
-      "published": "2026-12-02T00:00:00+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-      "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "published": "2026-12-01T22:01:45+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "published": "2026-12-01T21:10:23+05:30"
+      "source": "Sysdig",
+      "category": "Cloud & Container",
+      "title": "Kubernetes 1.38 - New security features",
+      "link": "https://webflow.sysdig.com/blog/kubernetes-1-38-new-security-features",
+      "published": "2026-12-03T00:00:00+00:00"
     }
   ],
   "meetups": [],
