@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:35:17.629405+00:00",
+  "generated_at": "2026-12-05T19:03:22.912907+00:00",
   "devops": [
     {
       "source": "Docker Blog",
@@ -7,13 +7,6 @@
       "title": "Docker and the move to post-quantum cryptography",
       "link": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
       "published": "2026-12-04T18:07:50+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
-      "published": "2026-12-04T17:00:00+00:00"
     },
     {
       "source": "Google Cloud Blog",
@@ -44,6 +37,13 @@
       "published": "2026-12-04T17:00:00+00:00"
     },
     {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "published": "2026-12-04T17:00:00+00:00"
+    },
+    {
       "source": "CNCF Blog",
       "category": "Cloud Native",
       "title": "CRI-O ended support for container-level restore",
@@ -63,34 +63,6 @@
       "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
       "link": "https://azure.microsoft.com/updates?id=582734",
       "published": "2026-12-03T19:21:32+00:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
-      "link": "https://azure.microsoft.com/updates?id=582683",
-      "published": "2026-12-03T17:00:34+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "How state health agencies can tackle complex workflows with Gemini",
-      "link": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
-      "published": "2026-12-03T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Prescribing innovation: Lessons from Myralis\u2019 AI journey with Cortex Framework",
-      "link": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/",
-      "published": "2026-12-03T17:00:00+00:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC",
-      "link": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/",
-      "published": "2026-12-03T12:30:00+00:00"
     }
   ],
   "devsecops": [
@@ -143,28 +115,39 @@
       "date_only": true
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-120705 \u2014 OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
-      "published": "2026-11-27T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "published": "2026-12-05T23:42:30+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-129243 \u2014 OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-      "published": "2026-11-27T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "published": "2026-12-05T16:46:48+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-136716 \u2014 Drupal Core: Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
-      "published": "2026-11-27T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "published": "2026-12-05T16:34:59+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "published": "2026-12-05T11:21:09+05:30"
+    },
+    {
+      "source": "OpenSSF",
+      "category": "Supply Chain",
+      "title": "Apply Now: OpenSSF Winter \u2013 Spring 2027 Mentorship Opportunities",
+      "link": "https://openssf.org/blog/2026/12/04/apply-now-openssf-winter-spring-2027-mentorship-opportunities/",
+      "published": "2026-12-04T20:37:28+00:00"
     },
     {
       "source": "Aqua Security",
@@ -218,58 +201,16 @@
     {
       "source": "Sysdig",
       "category": "Cloud & Container",
-      "title": "Security briefing: November 2026",
-      "link": "https://webflow.sysdig.com/blog/security-briefing-november-2026",
+      "title": "Step one of post-quantum cryptography migration is knowing what you're running",
+      "link": "https://webflow.sysdig.com/blog/step-one-of-post-quantum-migration-is-knowing-what-youre-running",
       "published": "2026-12-04T00:00:00+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-      "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-      "published": "2026-12-03T23:53:43+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-      "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-      "published": "2026-12-03T22:54:41+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-      "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-      "published": "2026-12-03T22:34:49+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-      "published": "2026-12-03T15:03:45+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-      "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-      "published": "2026-12-03T14:26:46+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-      "published": "2026-12-03T12:14:42+05:30"
     },
     {
       "source": "Sysdig",
       "category": "Cloud & Container",
-      "title": "Kubernetes 1.38 - New security features",
-      "link": "https://webflow.sysdig.com/blog/kubernetes-1-38-new-security-features",
-      "published": "2026-12-03T00:00:00+00:00"
+      "title": "Security briefing: November 2026",
+      "link": "https://webflow.sysdig.com/blog/security-briefing-november-2026",
+      "published": "2026-12-04T00:00:00+00:00"
     }
   ],
   "meetups": [],
