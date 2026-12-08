@@ -1,7 +1,65 @@
 {
-  "generated_at": "2026-12-06T19:01:44.403645+00:00",
-  "devops": [],
+  "generated_at": "2026-12-08T00:18:21.453663+00:00",
+  "devops": [
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "How enterprises are scaling agentic work with Gemini 4 Hydrogen and Neon on Google Cloud",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/gemini-4-hydrogen-and-gemini-4-neon-on-google-cloud/",
+      "published": "2026-12-07T23:00:00+00:00"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
+      "link": "https://azure.microsoft.com/updates?id=582748",
+      "published": "2026-12-07T18:20:41+00:00"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[In preview] Public Preview: Submit Databricks support cases directly from Azure Databricks workspaces",
+      "link": "https://azure.microsoft.com/updates?id=582502",
+      "published": "2026-12-07T17:34:29+00:00"
+    },
+    {
+      "source": "Docker Blog",
+      "category": "Cloud Native",
+      "title": "How to use Docker Sandboxes with Zed and Claude Code",
+      "link": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
+      "published": "2026-12-07T17:09:52+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Automating CI/CD and AgentOps for BigQuery data agents",
+      "link": "https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/",
+      "published": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[Launched] Generally Available: Terraform support for Azure HorizonDB",
+      "link": "https://azure.microsoft.com/updates?id=578291",
+      "published": "2026-12-07T16:52:26+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "Choosing a vendor-neutral AI coding harness",
+      "link": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
+      "published": "2026-12-07T12:30:00+00:00"
+    }
+  ],
   "devsecops": [
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-145693 \u2014 Microsoft Exchange Server: Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+      "published": "2026-12-07T12:00:00+00:00",
+      "date_only": true
+    },
     {
       "source": "CISA KEV",
       "category": "Actively Exploited",
@@ -35,55 +93,53 @@
       "date_only": true
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-125160 \u2014 TYPO3 TYPO3 CMS: TYPO3 CMS Information Disclosure Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
-      "published": "2026-11-30T12:00:00+00:00",
-      "date_only": true
-    },
-    {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-61500 \u2014 Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
-      "published": "2026-11-30T12:00:00+00:00",
-      "date_only": true
-    },
-    {
       "source": "The Hacker News",
       "category": "Threats",
-      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-      "published": "2026-12-05T23:42:30+05:30"
+      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "published": "2026-12-07T23:20:04+05:30"
     },
     {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "The State of Cybersecurity in the Age of AI",
-      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-      "published": "2026-12-05T16:46:48+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-      "published": "2026-12-05T16:34:59+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "published": "2026-12-05T11:21:09+05:30"
-    },
-    {
-      "source": "OpenSSF",
+      "source": "GitHub Security Blog",
       "category": "Supply Chain",
-      "title": "Apply Now: OpenSSF Winter \u2013 Spring 2027 Mentorship Opportunities",
-      "link": "https://openssf.org/blog/2026/12/04/apply-now-openssf-winter-spring-2027-mentorship-opportunities/",
-      "published": "2026-12-04T20:37:28+00:00"
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "published": "2026-12-07T16:54:29+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "published": "2026-12-07T18:26:26+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "published": "2026-12-07T11:46:21+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "published": "2026-12-07T11:12:14+05:30"
+    },
+    {
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "Secret Validation Can Leak the Secret It's Checking",
+      "link": "https://snyk.io/blog/secret-validation-credential-leak/",
+      "published": "2026-12-07T04:00:00+00:00"
+    },
+    {
+      "source": "Sysdig",
+      "category": "Cloud & Container",
+      "title": "Who owns the AI already running in your organization?",
+      "link": "https://webflow.sysdig.com/blog/who-owns-the-ai-already-running-in-your-organization",
+      "published": "2026-12-07T00:00:00+00:00"
     }
   ],
   "meetups": [],
