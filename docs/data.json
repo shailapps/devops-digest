@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-12-16T04:55:49.678741+00:00",
+  "generated_at": "2026-12-16T20:08:22.459197+00:00",
   "devops": [
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Closing the loop from AI insights to action with one semantic model",
+      "link": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
+      "published": "2026-12-16T18:30:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
+      "published": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "How Moloco processes 1 trillion bid requests with Google Cloud\u2019s borderless Lakehouse",
+      "link": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
+      "published": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
+      "link": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
+      "published": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
+      "published": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "The best of Cyber Defense Summit 2026, now on demand",
+      "link": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
+      "published": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Which ADK runtime control to choose and when",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/which-adk-runtime-control-to-choose-and-when/",
+      "published": "2026-12-16T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Accelerating research and scientific discovery in the agentic era",
+      "link": "https://cloud.google.com/blog/topics/public-sector/accelerating-research-and-scientific-discovery-in-the-agentic-era/",
+      "published": "2026-12-16T15:00:00+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem",
+      "link": "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/",
+      "published": "2026-12-16T12:30:00+00:00"
+    },
+    {
+      "source": "Kubernetes Blog",
+      "category": "Cloud Native",
+      "title": "Kubernetes v1.38: The Lotus of the Heart",
+      "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
+      "published": "2026-12-16T00:00:00+00:00"
+    },
     {
       "source": "Azure Updates",
       "category": "Cloud",
@@ -9,60 +79,11 @@
       "published": "2026-12-15T19:03:39+00:00"
     },
     {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
-      "link": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
-      "published": "2026-12-15T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
-      "link": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
-      "published": "2026-12-15T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Optimizing token usage with semantic caching",
-      "link": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
-      "published": "2026-12-15T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
-      "link": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
-      "published": "2026-12-15T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
-      "link": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
-      "published": "2026-12-15T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "How Snap cut reinforcement learning time 2.7x on GKE \u2014 with the same GPUs",
-      "link": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
-      "published": "2026-12-15T17:00:00+00:00"
-    },
-    {
       "source": "CNCF Blog",
       "category": "Cloud Native",
       "title": "What\u2019s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live",
       "link": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
       "published": "2026-12-15T16:27:28+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "From Lean to everyday QA: Formal methods for technical docs",
-      "link": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/",
-      "published": "2026-12-15T14:00:00+00:00"
     },
     {
       "source": "CNCF Blog",
@@ -84,37 +105,177 @@
       "title": "What carries over from NGINX to Gateway API, and what comes next",
       "link": "https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/",
       "published": "2026-12-14T21:54:37+00:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
-      "link": "https://azure.microsoft.com/updates?id=580100",
-      "published": "2026-12-14T18:39:50+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
-      "link": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
-      "published": "2026-12-14T17:00:00+00:00"
-    },
-    {
-      "source": "AWS Blog",
-      "category": "Cloud",
-      "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
-      "link": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
-      "published": "2026-12-14T16:30:02+00:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "Prompt injection evals: Six models, one boundary, nothing left the company",
-      "link": "https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company/",
-      "published": "2026-12-14T12:30:00+00:00"
     }
   ],
   "devsecops": [
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2022-32793 \u2014 Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2022-26771 \u2014 Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2024-3157 \u2014 Google Chromium: Google Chromium Out-of-Bounds Write Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-120017 \u2014 SAP NetWeaver AS ABAP and ABAP Platform: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2025-29927 \u2014 Vercel Next.js: Vercel Next.js Improper Authorization Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-86934 \u2014 Claris FileMaker Server: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-58072 \u2014 Veeam Service Provider Console: Veeam Service Provider Console Path Traversal Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-58073 \u2014 Veeam Service Provider Console: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-41225 \u2014 F5 BIG-IP: F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2025-54249 \u2014 Adobe Experience Manager: Adobe Experience Manager Server-Side Request Forgery Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2025-4576 \u2014 Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2025-4123 \u2014 Grafana Grafana: Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2025-4388 \u2014 Liferay Portal and DXP: Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2025-46337 \u2014 ADOdb ADOdb: ADOdb SQL Injection Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2024-38474 \u2014 Apache HTTP Server: Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2024-25608 \u2014 Liferay Portal and DXP: Liferay Portal and DXP Open Redirect Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2024-37152 \u2014 Argo Project Argo CD: Argo Project Argo CD Improper Authentication Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2023-45648 \u2014 Apache Tomcat: Apache Tomcat Improper Input Validation Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2022-0342 \u2014 Zyxel Multiple Firewalls: Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-142383 \u2014 Fortinet FortiWeb: Fortinet FortiWeb Path Traversal Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-131524 \u2014 Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+      "published": "2026-12-16T12:00:00+00:00",
+      "date_only": true
+    },
     {
       "source": "CISA KEV",
       "category": "Actively Exploited",
@@ -220,6 +381,76 @@
       "date_only": true
     },
     {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "published": "2026-12-17T00:56:51+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "published": "2026-12-17T00:19:03+05:30"
+    },
+    {
+      "source": "GitHub Security Blog",
+      "category": "Supply Chain",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "published": "2026-12-16T17:31:44+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "published": "2026-12-16T22:30:55+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "published": "2026-12-16T22:26:17+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "published": "2026-12-16T18:24:08+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+      "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "published": "2026-12-16T16:54:34+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "published": "2026-12-16T15:54:02+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "published": "2026-12-16T11:16:48+05:30"
+    },
+    {
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "What Building the Snyk Software Factory Taught Us",
+      "link": "https://snyk.io/blog/building-snyk-software-factory-ai-agents/",
+      "published": "2026-12-16T04:00:00+00:00"
+    },
+    {
       "source": "OpenSSF",
       "category": "Supply Chain",
       "title": "Why upstream-downstream collaboration is critical for the CRA to succeed | Tech Talk",
@@ -281,69 +512,6 @@
       "title": "From NSA Guidance to Action: Planning Your Post-Quantum Migration with Snyk",
       "link": "https://snyk.io/blog/planning-your-post-quantum-migration-snyk/",
       "published": "2026-12-15T04:00:00+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "published": "2026-12-14T22:31:55+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
-      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "published": "2026-12-14T22:22:05+05:30"
-    },
-    {
-      "source": "OpenSSF",
-      "category": "Supply Chain",
-      "title": "Tech Talk Recap: How Upstream Contribution Minimizes Technical Debt and Streamlines CRA Reporting",
-      "link": "https://openssf.org/blog/2026/12/14/tech-talk-recap-how-upstream-contribution-minimizes-technical-debt-and-streamlines-cra-reporting/",
-      "published": "2026-12-14T16:15:15+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "published": "2026-12-14T21:07:39+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "published": "2026-12-14T18:46:33+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
-      "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
-      "published": "2026-12-14T17:10:03+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-      "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-      "published": "2026-12-14T15:33:00+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-      "published": "2026-12-14T13:27:25+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-      "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-      "published": "2026-12-14T13:18:35+05:30"
     }
   ],
   "meetups": [],
