@@ -1,6 +1,83 @@
 {
-  "generated_at": "2026-12-15T08:15:55.625557+00:00",
+  "generated_at": "2026-12-16T04:55:49.678741+00:00",
   "devops": [
+    {
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
+      "link": "https://azure.microsoft.com/updates?id=583252",
+      "published": "2026-12-15T19:03:39+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
+      "link": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
+      "published": "2026-12-15T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
+      "link": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
+      "published": "2026-12-15T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Optimizing token usage with semantic caching",
+      "link": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
+      "published": "2026-12-15T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+      "published": "2026-12-15T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
+      "link": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
+      "published": "2026-12-15T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "How Snap cut reinforcement learning time 2.7x on GKE \u2014 with the same GPUs",
+      "link": "https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/",
+      "published": "2026-12-15T17:00:00+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "What\u2019s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live",
+      "link": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/",
+      "published": "2026-12-15T16:27:28+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "From Lean to everyday QA: Formal methods for technical docs",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/from-lean-to-everyday-qa-formal-methods-for-technical-docs/",
+      "published": "2026-12-15T14:00:00+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "The platform must account for what its agents do",
+      "link": "https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/",
+      "published": "2026-12-15T12:30:00+00:00"
+    },
+    {
+      "source": "Kubernetes Blog",
+      "category": "Cloud Native",
+      "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+      "link": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+      "published": "2026-12-15T00:00:00+00:00"
+    },
     {
       "source": "CNCF Blog",
       "category": "Cloud Native",
@@ -23,32 +100,11 @@
       "published": "2026-12-14T17:00:00+00:00"
     },
     {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
-      "link": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
-      "published": "2026-12-14T17:00:00+00:00"
-    },
-    {
       "source": "AWS Blog",
       "category": "Cloud",
       "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
       "link": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
       "published": "2026-12-14T16:30:02+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
-      "published": "2026-12-14T14:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Why \u201cfast wrong answers\u201d break autonomous AI \u2014 and the right approach to fix it",
-      "link": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
-      "published": "2026-12-14T13:00:00+00:00"
     },
     {
       "source": "CNCF Blog",
@@ -59,6 +115,22 @@
     }
   ],
   "devsecops": [
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-142119 \u2014 ONLYOFFICE Workspace: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+      "published": "2026-12-15T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-123903 \u2014 Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+      "published": "2026-12-15T12:00:00+00:00",
+      "date_only": true
+    },
     {
       "source": "CISA KEV",
       "category": "Actively Exploited",
@@ -146,6 +218,69 @@
       "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
       "published": "2026-12-09T12:00:00+00:00",
       "date_only": true
+    },
+    {
+      "source": "OpenSSF",
+      "category": "Supply Chain",
+      "title": "Why upstream-downstream collaboration is critical for the CRA to succeed | Tech Talk",
+      "link": "https://openssf.org/policy/2026/12/15/why-upstream-downstream-collaboration-is-critical-for-the-cra-to-succeed-tech-talk/",
+      "published": "2026-12-15T22:06:21+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "published": "2026-12-15T21:52:43+05:30"
+    },
+    {
+      "source": "GitHub Security Blog",
+      "category": "Supply Chain",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "published": "2026-12-15T16:00:00+00:00"
+    },
+    {
+      "source": "OpenSSF",
+      "category": "Supply Chain",
+      "title": "What\u2019s in the SOSS? Podcast #79 \u2013 S3E31 2026 Year End Wrap Up: The Guest Who Changed Your Mind",
+      "link": "https://openssf.org/podcast/2026/12/15/whats-in-the-soss-podcast-79-s3e31-2026-year-end-wrap-up-the-guest-who-changed-your-mind/",
+      "published": "2026-12-15T15:02:34+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "published": "2026-12-15T19:57:17+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "published": "2026-12-15T18:05:00+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "published": "2026-12-15T14:57:30+05:30"
+    },
+    {
+      "source": "Aqua Security",
+      "category": "Cloud & Container",
+      "title": "How Should You Evaluate Runtime Security in AI Workloads?",
+      "link": "https://www.aquasec.com/blog/runtime-security-evaluation-ai/",
+      "published": "2026-12-15T08:55:47+00:00"
+    },
+    {
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "From NSA Guidance to Action: Planning Your Post-Quantum Migration with Snyk",
+      "link": "https://snyk.io/blog/planning-your-post-quantum-migration-snyk/",
+      "published": "2026-12-15T04:00:00+00:00"
     },
     {
       "source": "The Hacker News",
