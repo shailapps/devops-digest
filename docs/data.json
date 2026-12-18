@@ -1,12 +1,96 @@
 {
-  "generated_at": "2026-12-17T17:02:59.456411+00:00",
+  "generated_at": "2026-12-18T16:36:37.719031+00:00",
   "devops": [
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "How we co-designed and trained the next fully open Olmo on Google Cloud TPUs",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
+      "published": "2026-12-18T16:30:00+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "Istio PQC Update",
+      "link": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
+      "published": "2026-12-18T12:30:00+00:00"
+    },
     {
       "source": "Google Cloud Blog",
       "category": "Cloud",
       "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
       "link": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
       "published": "2026-12-18T01:00:00+00:00"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
+      "link": "https://azure.microsoft.com/updates?id=583641",
+      "published": "2026-12-17T19:46:21+00:00"
+    },
+    {
+      "source": "Docker Blog",
+      "category": "Cloud Native",
+      "title": "How to Use Docker Sandboxes with Cline",
+      "link": "https://www.docker.com/blog/docker-sandboxes-cline/",
+      "published": "2026-12-17T19:30:00+00:00"
+    },
+    {
+      "source": "Kubernetes Blog",
+      "category": "Cloud Native",
+      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+      "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+      "published": "2026-12-17T10:30:00-08:00"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
+      "link": "https://azure.microsoft.com/updates?id=583435",
+      "published": "2026-12-17T18:17:28+00:00"
+    },
+    {
+      "source": "AWS DevOps Blog",
+      "category": "DevOps",
+      "title": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them",
+      "link": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/",
+      "published": "2026-12-17T18:06:35+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
+      "link": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
+      "published": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
+      "link": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
+      "published": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "What\u2019s new in PostgreSQL 19, now available in Cloud SQL",
+      "link": "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/",
+      "published": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL",
+      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/",
+      "published": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
+      "link": "https://azure.microsoft.com/updates?id=571509",
+      "published": "2026-12-17T16:34:18+00:00"
     },
     {
       "source": "Docker Blog",
@@ -25,75 +109,43 @@
     {
       "source": "Google Cloud Blog",
       "category": "Cloud",
+      "title": "What\u2019s new with Google Data Cloud",
+      "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
+      "published": "2026-12-17T08:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
       "title": "From fragmented to fluid: Connecting data to build the agentic future",
       "link": "https://cloud.google.com/blog/topics/public-sector/from-fragmented-to-fluid-connecting-data-to-build-the-agentic-future/",
       "published": "2026-12-17T07:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Closing the loop from AI insights to action with one semantic model",
-      "link": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
-      "published": "2026-12-16T18:30:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
-      "link": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
-      "published": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "How Moloco processes 1 trillion bid requests with Google Cloud\u2019s borderless Lakehouse",
-      "link": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
-      "published": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
-      "link": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
-      "published": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
-      "link": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
-      "published": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "The best of Cyber Defense Summit 2026, now on demand",
-      "link": "https://cloud.google.com/blog/products/identity-security/the-best-of-cyber-defense-summit-2026-now-on-demand/",
-      "published": "2026-12-16T17:00:00+00:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem",
-      "link": "https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/",
-      "published": "2026-12-16T12:30:00+00:00"
-    },
-    {
-      "source": "Kubernetes Blog",
-      "category": "Cloud Native",
-      "title": "Kubernetes v1.38: The Lotus of the Heart",
-      "link": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-      "published": "2026-12-16T00:00:00+00:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
-      "link": "https://azure.microsoft.com/updates?id=583252",
-      "published": "2026-12-15T19:03:39+00:00"
     }
   ],
   "devsecops": [
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-151754 \u2014 Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+      "published": "2026-12-17T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-154269 \u2014 Drupal Core: Drupal Core Missing Authorization Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+      "published": "2026-12-17T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-133146 \u2014 Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+      "published": "2026-12-17T12:00:00+00:00",
+      "date_only": true
+    },
     {
       "source": "CISA KEV",
       "category": "Actively Exploited",
@@ -295,36 +347,88 @@
       "date_only": true
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-136858 \u2014 JetBrains TeamCity: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-      "published": "2026-12-10T12:00:00+00:00",
-      "date_only": true
+      "source": "GitHub Security Blog",
+      "category": "Supply Chain",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "published": "2026-12-18T16:00:00+00:00"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-147577 \u2014 Fortinet FortiAnalyzer and FortiManager: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
-      "published": "2026-12-10T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "published": "2026-12-18T17:32:23+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-0342 \u2014 Palo Alto Networks PAN-OS: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-      "published": "2026-12-10T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "published": "2026-12-18T16:43:35+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-105519 \u2014 Microsoft Windows: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-      "published": "2026-12-10T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "published": "2026-12-18T14:26:08+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "published": "2026-12-18T11:30:54+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "published": "2026-12-18T10:51:43+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "published": "2026-12-18T10:51:26+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "published": "2026-12-18T10:48:19+05:30"
+    },
+    {
+      "source": "Sysdig",
+      "category": "Cloud & Container",
+      "title": "Why your coding agent looks like a C2 implant",
+      "link": "https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "source": "Sysdig",
+      "category": "Cloud & Container",
+      "title": "The citizen developer: Securing agentic AI use across your organization",
+      "link": "https://www.sysdig.com/blog/citizen-developer-securing-agentic-ai-use-across-organization",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
+      "source": "GitHub Security Blog",
+      "category": "Supply Chain",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "published": "2026-12-17T23:34:10+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "published": "2026-12-18T00:25:47+05:30"
     },
     {
       "source": "The Hacker News",
@@ -369,13 +473,6 @@
       "published": "2026-12-17T14:17:35+05:30"
     },
     {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "published": "2026-12-17T10:46:22+05:30"
-    },
-    {
       "source": "Kubernetes CVE Feed",
       "category": "Advisories",
       "title": "CVE-2026-153332",
@@ -383,74 +480,11 @@
       "published": "2026-12-16T21:38:38+00:00"
     },
     {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "published": "2026-12-17T00:56:51+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "published": "2026-12-17T00:19:03+05:30"
-    },
-    {
       "source": "GitHub Security Blog",
       "category": "Supply Chain",
       "title": "How to use evals to make GitHub Copilot more effective",
       "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
       "published": "2026-12-16T17:31:44+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "published": "2026-12-16T22:30:55+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "published": "2026-12-16T22:26:17+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "published": "2026-12-16T18:24:08+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-      "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "published": "2026-12-16T16:54:34+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-      "published": "2026-12-16T15:54:02+05:30"
-    },
-    {
-      "source": "Snyk",
-      "category": "AppSec",
-      "title": "What Building the Snyk Software Factory Taught Us",
-      "link": "https://snyk.io/blog/building-snyk-software-factory-ai-agents/",
-      "published": "2026-12-16T04:00:00+00:00"
-    },
-    {
-      "source": "OpenSSF",
-      "category": "Supply Chain",
-      "title": "Why upstream-downstream collaboration is critical for the CRA to succeed | Tech Talk",
-      "link": "https://openssf.org/policy/2026/12/15/why-upstream-downstream-collaboration-is-critical-for-the-cra-to-succeed-tech-talk/",
-      "published": "2026-12-15T22:06:21+00:00"
     }
   ],
   "meetups": [],
