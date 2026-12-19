@@ -1,12 +1,75 @@
 {
-  "generated_at": "2026-12-18T16:36:37.719031+00:00",
+  "generated_at": "2026-12-19T15:40:25.570039+00:00",
   "devops": [
     {
       "source": "Google Cloud Blog",
       "category": "Cloud",
-      "title": "How we co-designed and trained the next fully open Olmo on Google Cloud TPUs",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/",
-      "published": "2026-12-18T16:30:00+00:00"
+      "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
+      "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
+      "published": "2026-12-18T21:30:00+00:00"
+    },
+    {
+      "source": "AWS DevOps Blog",
+      "category": "DevOps",
+      "title": "Top Sessions from the Developer Tools Track at AWS re:Invent 2026",
+      "link": "https://aws.amazon.com/blogs/devops/top-sessions-from-the-developer-tools-track-at-aws-reinvent-2026/",
+      "published": "2026-12-18T20:47:30+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
+      "link": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
+      "published": "2026-12-18T20:30:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
+      "link": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
+      "published": "2026-12-18T20:00:00+00:00"
+    },
+    {
+      "source": "Kubernetes Blog",
+      "category": "Cloud Native",
+      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
+      "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
+      "published": "2026-12-18T10:30:00-08:00"
+    },
+    {
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+      "link": "https://azure.microsoft.com/updates?id=583590",
+      "published": "2026-12-18T18:22:05+00:00"
+    },
+    {
+      "source": "Docker Blog",
+      "category": "Cloud Native",
+      "title": "What we shipped on Docker Hub in 2026",
+      "link": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
+      "published": "2026-12-18T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "published": "2026-12-18T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "What\u2019s new with Google Cloud",
+      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "published": "2026-12-18T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Interoperability and choice in the agentic era",
+      "link": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/",
+      "published": "2026-12-18T17:00:00+00:00"
     },
     {
       "source": "CNCF Blog",
@@ -14,13 +77,6 @@
       "title": "Istio PQC Update",
       "link": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
       "published": "2026-12-18T12:30:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
-      "link": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
-      "published": "2026-12-18T01:00:00+00:00"
     },
     {
       "source": "Azure Updates",
@@ -58,34 +114,6 @@
       "published": "2026-12-17T18:06:35+00:00"
     },
     {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
-      "link": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
-      "published": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
-      "link": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
-      "published": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "What\u2019s new in PostgreSQL 19, now available in Cloud SQL",
-      "link": "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/",
-      "published": "2026-12-17T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL",
-      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/",
-      "published": "2026-12-17T17:00:00+00:00"
-    },
-    {
       "source": "Azure Updates",
       "category": "Cloud",
       "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
@@ -100,28 +128,101 @@
       "published": "2026-12-17T16:30:00+00:00"
     },
     {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer",
-      "link": "https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/",
-      "published": "2026-12-17T12:30:00+00:00"
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "link": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
+      "published": null
     },
     {
       "source": "Google Cloud Blog",
       "category": "Cloud",
-      "title": "What\u2019s new with Google Data Cloud",
-      "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-      "published": "2026-12-17T08:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "From fragmented to fluid: Connecting data to build the agentic future",
-      "link": "https://cloud.google.com/blog/topics/public-sector/from-fragmented-to-fluid-connecting-data-to-build-the-agentic-future/",
-      "published": "2026-12-17T07:00:00+00:00"
+      "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
+      "link": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "published": null
     }
   ],
   "devsecops": [
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-152070 \u2014 Acronis Acronis Backup: Acronis Backup Improper Authorization Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+      "published": "2026-12-18T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-152079 \u2014 Acronis Acronis Backup: Acronis Backup OS Command Injection Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+      "published": "2026-12-18T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-146888 \u2014 Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+      "published": "2026-12-18T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-146879 \u2014 Mitel MiCollab: Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+      "published": "2026-12-18T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-146868 \u2014 Mitel MiCollab and MiVoice: Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+      "published": "2026-12-18T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-146859 \u2014 Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+      "published": "2026-12-18T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-146857 \u2014 Mitel MiCollab: Mitel MiCollab SQL Injection Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+      "published": "2026-12-18T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-155117 \u2014 Mitel MiCollab: Mitel MiCollab Untrusted Search Path Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+      "published": "2026-12-18T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-155111 \u2014 Mitel MiCollab: Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+      "published": "2026-12-18T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-155112 \u2014 Mitel MiCollab: Mitel MiCollab OS Command Injection Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+      "published": "2026-12-18T12:00:00+00:00",
+      "date_only": true
+    },
     {
       "source": "CISA KEV",
       "category": "Actively Exploited",
@@ -339,12 +440,46 @@
       "date_only": true
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-140097 \u2014 Vite Vite: Vite Improper Encoding or Escaping of Output Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-      "published": "2026-12-11T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "published": "2026-12-19T12:19:06+05:30"
+    },
+    {
+      "source": "Kubernetes CVE Feed",
+      "category": "Advisories",
+      "title": "CVE-2026-153061",
+      "link": "https://github.com/kubernetes/kubernetes/issues/145137",
+      "published": "2026-12-19T00:01:10+00:00"
+    },
+    {
+      "source": "Kubernetes CVE Feed",
+      "category": "Advisories",
+      "title": "CVE-2026-153060",
+      "link": "https://github.com/kubernetes/kubernetes/issues/145136",
+      "published": "2026-12-19T00:01:09+00:00"
+    },
+    {
+      "source": "Kubernetes CVE Feed",
+      "category": "Advisories",
+      "title": "CVE-2026-153059",
+      "link": "https://github.com/kubernetes/kubernetes/issues/145135",
+      "published": "2026-12-19T00:01:08+00:00"
+    },
+    {
+      "source": "Kubernetes CVE Feed",
+      "category": "Advisories",
+      "title": "CVE-2026-150035",
+      "link": "https://github.com/kubernetes/kubernetes/issues/145134",
+      "published": "2026-12-19T00:01:07+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "published": "2026-12-18T23:14:35+05:30"
     },
     {
       "source": "GitHub Security Blog",
@@ -417,6 +552,13 @@
       "published": "2026-12-18T00:00:00+00:00"
     },
     {
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "We Ran Evo on 1,000+ of Our Own Repos: Our Post-Quantum Answers Got Faster, Cheaper, and More Complete",
+      "link": "https://snyk.io/blog/evo-cbom-post-quantum-benchmark/",
+      "published": "2026-12-18T00:00:00+00:00"
+    },
+    {
       "source": "GitHub Security Blog",
       "category": "Supply Chain",
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
@@ -429,62 +571,6 @@
       "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
       "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
       "published": "2026-12-18T00:25:47+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-      "published": "2026-12-17T20:25:00+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-      "published": "2026-12-17T20:19:19+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-      "published": "2026-12-17T19:21:19+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "published": "2026-12-17T18:10:00+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "published": "2026-12-17T17:00:39+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "published": "2026-12-17T14:17:35+05:30"
-    },
-    {
-      "source": "Kubernetes CVE Feed",
-      "category": "Advisories",
-      "title": "CVE-2026-153332",
-      "link": "https://github.com/kubernetes/kubernetes/issues/145015",
-      "published": "2026-12-16T21:38:38+00:00"
-    },
-    {
-      "source": "GitHub Security Blog",
-      "category": "Supply Chain",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "published": "2026-12-16T17:31:44+00:00"
     }
   ],
   "meetups": [],
