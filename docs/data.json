@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:40:25.570039+00:00",
+  "generated_at": "2026-12-20T15:56:27.536162+00:00",
   "devops": [
     {
       "source": "Google Cloud Blog",
@@ -53,13 +53,6 @@
     {
       "source": "Google Cloud Blog",
       "category": "Cloud",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "published": "2026-12-18T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
       "title": "What\u2019s new with Google Cloud",
       "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
       "published": "2026-12-18T17:00:00+00:00"
@@ -67,78 +60,29 @@
     {
       "source": "Google Cloud Blog",
       "category": "Cloud",
-      "title": "Interoperability and choice in the agentic era",
-      "link": "https://cloud.google.com/blog/topics/public-sector/interoperability-and-choice-in-the-agentic-era/",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
       "published": "2026-12-18T17:00:00+00:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "Istio PQC Update",
-      "link": "https://www.cncf.io/blog/2026/12/18/istio-pqc-update/",
-      "published": "2026-12-18T12:30:00+00:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
-      "link": "https://azure.microsoft.com/updates?id=583641",
-      "published": "2026-12-17T19:46:21+00:00"
-    },
-    {
-      "source": "Docker Blog",
-      "category": "Cloud Native",
-      "title": "How to Use Docker Sandboxes with Cline",
-      "link": "https://www.docker.com/blog/docker-sandboxes-cline/",
-      "published": "2026-12-17T19:30:00+00:00"
-    },
-    {
-      "source": "Kubernetes Blog",
-      "category": "Cloud Native",
-      "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
-      "link": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
-      "published": "2026-12-17T10:30:00-08:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "[Launched] Generally Available: SqlClient | AI Skill for SDS to MDS migration and MDS to latest MDS",
-      "link": "https://azure.microsoft.com/updates?id=583435",
-      "published": "2026-12-17T18:17:28+00:00"
-    },
-    {
-      "source": "AWS DevOps Blog",
-      "category": "DevOps",
-      "title": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them",
-      "link": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/",
-      "published": "2026-12-17T18:06:35+00:00"
-    },
-    {
-      "source": "Azure Updates",
-      "category": "Cloud",
-      "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters",
-      "link": "https://azure.microsoft.com/updates?id=571509",
-      "published": "2026-12-17T16:34:18+00:00"
-    },
-    {
-      "source": "Docker Blog",
-      "category": "Cloud Native",
-      "title": "Docker Sandboxes Now Come with Built-in Inference",
-      "link": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
-      "published": "2026-12-17T16:30:00+00:00"
     },
     {
       "source": "Google Cloud Blog",
       "category": "Cloud",
-      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
-      "link": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
-      "published": null
+      "title": "The year in Google Cloud - 2026",
+      "link": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
+      "published": "2026-12-18T17:00:00+00:00"
     },
     {
       "source": "Google Cloud Blog",
       "category": "Cloud",
       "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
       "link": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
+      "published": null
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
+      "link": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
       "published": null
     }
   ],
@@ -487,90 +431,6 @@
       "title": "Adding custom CodeQL queries to Code Scanning",
       "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
       "published": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-      "published": "2026-12-18T17:32:23+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "published": "2026-12-18T16:43:35+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "published": "2026-12-18T14:26:08+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "published": "2026-12-18T11:30:54+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-      "published": "2026-12-18T10:51:43+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-      "published": "2026-12-18T10:51:26+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-      "published": "2026-12-18T10:48:19+05:30"
-    },
-    {
-      "source": "Sysdig",
-      "category": "Cloud & Container",
-      "title": "Why your coding agent looks like a C2 implant",
-      "link": "https://www.sysdig.com/blog/why-your-coding-agent-looks-like-a-c2-implant",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "source": "Sysdig",
-      "category": "Cloud & Container",
-      "title": "The citizen developer: Securing agentic AI use across your organization",
-      "link": "https://www.sysdig.com/blog/citizen-developer-securing-agentic-ai-use-across-organization",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "source": "Snyk",
-      "category": "AppSec",
-      "title": "We Ran Evo on 1,000+ of Our Own Repos: Our Post-Quantum Answers Got Faster, Cheaper, and More Complete",
-      "link": "https://snyk.io/blog/evo-cbom-post-quantum-benchmark/",
-      "published": "2026-12-18T00:00:00+00:00"
-    },
-    {
-      "source": "GitHub Security Blog",
-      "category": "Supply Chain",
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "link": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "published": "2026-12-17T23:34:10+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-      "published": "2026-12-18T00:25:47+05:30"
     }
   ],
   "meetups": [],
