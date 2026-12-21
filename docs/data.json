@@ -1,75 +1,54 @@
 {
-  "generated_at": "2026-12-20T15:56:27.536162+00:00",
+  "generated_at": "2026-12-21T20:02:46.024427+00:00",
   "devops": [
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
-      "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
-      "published": "2026-12-18T21:30:00+00:00"
-    },
-    {
-      "source": "AWS DevOps Blog",
-      "category": "DevOps",
-      "title": "Top Sessions from the Developer Tools Track at AWS re:Invent 2026",
-      "link": "https://aws.amazon.com/blogs/devops/top-sessions-from-the-developer-tools-track-at-aws-reinvent-2026/",
-      "published": "2026-12-18T20:47:30+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
-      "link": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
-      "published": "2026-12-18T20:30:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
-      "link": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
-      "published": "2026-12-18T20:00:00+00:00"
-    },
     {
       "source": "Kubernetes Blog",
       "category": "Cloud Native",
-      "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
-      "link": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
-      "published": "2026-12-18T10:30:00-08:00"
+      "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+      "link": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+      "published": "2026-12-21T10:30:00-08:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes",
+      "link": "https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/",
+      "published": "2026-12-21T17:59:47+00:00"
     },
     {
       "source": "Azure Updates",
       "category": "Cloud",
-      "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
-      "link": "https://azure.microsoft.com/updates?id=583590",
-      "published": "2026-12-18T18:22:05+00:00"
+      "title": "[Launched] Generally Available: Vector data type support in mssql-python",
+      "link": "https://azure.microsoft.com/updates?id=583697",
+      "published": "2026-12-21T17:59:04+00:00"
     },
     {
-      "source": "Docker Blog",
+      "source": "Azure Updates",
+      "category": "Cloud",
+      "title": "[Launched] Generally Available: Vector data type support in tedious for Node.js",
+      "link": "https://azure.microsoft.com/updates?id=583702",
+      "published": "2026-12-21T17:58:24+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "What\u2019s new in AI infrastructure and orchestration in December",
+      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "published": "2026-12-21T17:00:00+00:00"
+    },
+    {
+      "source": "Google Cloud Blog",
+      "category": "Cloud",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "published": "2026-12-21T17:00:00+00:00"
+    },
+    {
+      "source": "CNCF Blog",
       "category": "Cloud Native",
-      "title": "What we shipped on Docker Hub in 2026",
-      "link": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
-      "published": "2026-12-18T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "What\u2019s new with Google Cloud",
-      "link": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "published": "2026-12-18T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "link": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-      "published": "2026-12-18T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "The year in Google Cloud - 2026",
-      "link": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-      "published": "2026-12-18T17:00:00+00:00"
+      "title": "Fluid-Sinapis: Intelligent cloud native cache management",
+      "link": "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/",
+      "published": "2026-12-21T12:00:00+00:00"
     },
     {
       "source": "Google Cloud Blog",
@@ -386,51 +365,44 @@
     {
       "source": "The Hacker News",
       "category": "Threats",
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "published": "2026-12-19T12:19:06+05:30"
-    },
-    {
-      "source": "Kubernetes CVE Feed",
-      "category": "Advisories",
-      "title": "CVE-2026-153061",
-      "link": "https://github.com/kubernetes/kubernetes/issues/145137",
-      "published": "2026-12-19T00:01:10+00:00"
-    },
-    {
-      "source": "Kubernetes CVE Feed",
-      "category": "Advisories",
-      "title": "CVE-2026-153060",
-      "link": "https://github.com/kubernetes/kubernetes/issues/145136",
-      "published": "2026-12-19T00:01:09+00:00"
-    },
-    {
-      "source": "Kubernetes CVE Feed",
-      "category": "Advisories",
-      "title": "CVE-2026-153059",
-      "link": "https://github.com/kubernetes/kubernetes/issues/145135",
-      "published": "2026-12-19T00:01:08+00:00"
-    },
-    {
-      "source": "Kubernetes CVE Feed",
-      "category": "Advisories",
-      "title": "CVE-2026-150035",
-      "link": "https://github.com/kubernetes/kubernetes/issues/145134",
-      "published": "2026-12-19T00:01:07+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-      "published": "2026-12-18T23:14:35+05:30"
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "published": "2026-12-22T00:23:31+05:30"
     },
     {
       "source": "GitHub Security Blog",
       "category": "Supply Chain",
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-      "published": "2026-12-18T16:00:00+00:00"
+      "title": "Highlights from Git 2.98",
+      "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "published": "2026-12-21T17:30:16+00:00"
+    },
+    {
+      "source": "GitHub Security Blog",
+      "category": "Supply Chain",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "published": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "published": "2026-12-21T17:59:54+05:30"
+    },
+    {
+      "source": "Sysdig",
+      "category": "Cloud & Container",
+      "title": "Your AI agents are grading their own homework",
+      "link": "https://www.sysdig.com/blog/your-ai-agents-are-grading-their-own-homework",
+      "published": "2026-12-21T00:00:00+00:00"
+    },
+    {
+      "source": "Sysdig",
+      "category": "Cloud & Container",
+      "title": "Introducing Sysdig\u2019s CLI Scanner MCP Mode",
+      "link": "https://www.sysdig.com/blog/introducing-sysdigs-cli-scanner-mcp-mode",
+      "published": "2026-12-21T00:00:00+00:00"
     }
   ],
   "meetups": [],
