@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-21T20:02:46.024427+00:00",
+  "generated_at": "2026-12-22T17:49:57.423697+00:00",
   "devops": [
+    {
+      "source": "Docker Blog",
+      "category": "Cloud Native",
+      "title": "My 2026 in Agents",
+      "link": "https://www.docker.com/blog/my-2026-in-agents/",
+      "published": "2026-12-22T17:00:00+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City",
+      "link": "https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/",
+      "published": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3",
+      "link": "https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3/",
+      "published": "2026-12-21T22:26:26+00:00"
+    },
+    {
+      "source": "Docker Blog",
+      "category": "Cloud Native",
+      "title": "How to Sandbox Claude Code: Run It Unattended, Safely",
+      "link": "https://www.docker.com/blog/how-to-sandbox-claude-code/",
+      "published": "2026-12-21T21:04:02+00:00"
+    },
+    {
+      "source": "Docker Blog",
+      "category": "Cloud Native",
+      "title": "Docker Sandboxes, Local vs. Cloud: Where Each Agent Task Should Run",
+      "link": "https://www.docker.com/blog/docker-sandboxes-local-vs-cloud/",
+      "published": "2026-12-21T20:43:27+00:00"
+    },
     {
       "source": "Kubernetes Blog",
       "category": "Cloud Native",
@@ -363,6 +398,48 @@
       "date_only": true
     },
     {
+      "source": "GitHub Security Blog",
+      "category": "Supply Chain",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "published": "2026-12-22T16:00:00+00:00"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "published": "2026-12-22T20:23:38+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "published": "2026-12-22T08:09:40+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "published": "2026-12-22T07:56:28+05:30"
+    },
+    {
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "pymilvus 3.0.6: How a Hijacked sre-ci-robot Account Shipped a Credential Stealer Through Trusted Publishing",
+      "link": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/",
+      "published": "2026-12-22T00:00:00+00:00"
+    },
+    {
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "LeaderboardCoup on skills.sh: what Snyk's scans of the malicious skills show",
+      "link": "https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/",
+      "published": "2026-12-22T00:00:00+00:00"
+    },
+    {
       "source": "The Hacker News",
       "category": "Threats",
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
@@ -386,7 +463,7 @@
     {
       "source": "The Hacker News",
       "category": "Threats",
-      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
       "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
       "published": "2026-12-21T17:59:54+05:30"
     },
