@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-22T17:49:57.423697+00:00",
+  "generated_at": "2026-12-23T17:43:16.500948+00:00",
   "devops": [
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
+      "link": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
+      "published": "2026-12-23T15:11:51+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "Remediating CVEs across the stack",
+      "link": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
+      "published": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "source": "Kubernetes Blog",
+      "category": "Cloud Native",
+      "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
+      "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
+      "published": "2026-12-22T10:30:00-08:00"
+    },
     {
       "source": "Docker Blog",
       "category": "Cloud Native",
@@ -67,27 +88,6 @@
     {
       "source": "Google Cloud Blog",
       "category": "Cloud",
-      "title": "What\u2019s new in AI infrastructure and orchestration in December",
-      "link": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
-      "published": "2026-12-21T17:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "published": "2026-12-21T17:00:00+00:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "Fluid-Sinapis: Intelligent cloud native cache management",
-      "link": "https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/",
-      "published": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "source": "Google Cloud Blog",
-      "category": "Cloud",
       "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
       "link": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
       "published": null
@@ -101,6 +101,22 @@
     }
   ],
   "devsecops": [
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-138442 \u2014 ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+      "published": "2026-12-22T12:00:00+00:00",
+      "date_only": true
+    },
+    {
+      "source": "CISA KEV",
+      "category": "Actively Exploited",
+      "title": "CVE-2026-145459 \u2014 Apple iOS and iPadOS: Apple iOS and iPadOS SQL Injection Vulnerability",
+      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+      "published": "2026-12-22T12:00:00+00:00",
+      "date_only": true
+    },
     {
       "source": "CISA KEV",
       "category": "Actively Exploited",
@@ -382,20 +398,39 @@
       "date_only": true
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-142119 \u2014 ONLYOFFICE Workspace: ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-      "published": "2026-12-15T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "published": "2026-12-23T22:20:51+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-123903 \u2014 Broadcom VMware vCenter Server: Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-      "published": "2026-12-15T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "published": "2026-12-23T21:39:00+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "published": "2026-12-23T15:30:46+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "published": "2026-12-23T13:36:55+05:30"
+    },
+    {
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab",
+      "link": "https://snyk.io/blog/snyk-partners-with-cmu-cylab/",
+      "published": "2026-12-23T04:00:00+00:00"
     },
     {
       "source": "GitHub Security Blog",
@@ -410,6 +445,13 @@
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
       "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
       "published": "2026-12-22T20:23:38+05:30"
+    },
+    {
+      "source": "Snyk",
+      "category": "AppSec",
+      "title": "NemesIIS Changed the Patch-to-Worm Clock - Snyk API & Web Detects It Today",
+      "link": "https://snyk.io/blog/nemesiis-changed-patch-to-worm-clock-snyk-api-web/",
+      "published": "2026-12-22T04:00:00+00:00"
     },
     {
       "source": "The Hacker News",
@@ -445,41 +487,6 @@
       "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
       "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
       "published": "2026-12-22T00:23:31+05:30"
-    },
-    {
-      "source": "GitHub Security Blog",
-      "category": "Supply Chain",
-      "title": "Highlights from Git 2.98",
-      "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "published": "2026-12-21T17:30:16+00:00"
-    },
-    {
-      "source": "GitHub Security Blog",
-      "category": "Supply Chain",
-      "title": "These are the Copilot skills GitHub employees use every day",
-      "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-      "published": "2026-12-21T16:00:00+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-      "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-      "published": "2026-12-21T17:59:54+05:30"
-    },
-    {
-      "source": "Sysdig",
-      "category": "Cloud & Container",
-      "title": "Your AI agents are grading their own homework",
-      "link": "https://www.sysdig.com/blog/your-ai-agents-are-grading-their-own-homework",
-      "published": "2026-12-21T00:00:00+00:00"
-    },
-    {
-      "source": "Sysdig",
-      "category": "Cloud & Container",
-      "title": "Introducing Sysdig\u2019s CLI Scanner MCP Mode",
-      "link": "https://www.sysdig.com/blog/introducing-sysdigs-cli-scanner-mcp-mode",
-      "published": "2026-12-21T00:00:00+00:00"
     }
   ],
   "meetups": [],
