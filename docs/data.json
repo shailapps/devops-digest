@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-24T17:31:34.421485+00:00",
+  "generated_at": "2026-12-25T17:29:04.419216+00:00",
   "devops": [
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "When can you retire a signing algorithm?",
+      "link": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
+      "published": "2026-12-25T12:30:00+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "When OpenTelemetry context survives a message broker, and when it doesn\u2019t",
+      "link": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
+      "published": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "source": "CNCF Blog",
+      "category": "Cloud Native",
+      "title": "How to build your own DBaaS",
+      "link": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
+      "published": "2026-12-24T20:24:41+00:00"
+    },
     {
       "source": "Kubernetes Blog",
       "category": "Cloud Native",
       "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
       "link": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
       "published": "2026-12-23T10:30:00-08:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all",
-      "link": "https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/",
-      "published": "2026-12-23T15:11:51+00:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "Remediating CVEs across the stack",
-      "link": "https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/",
-      "published": "2026-12-23T12:00:00+00:00"
-    },
-    {
-      "source": "Kubernetes Blog",
-      "category": "Cloud Native",
-      "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
-      "link": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
-      "published": "2026-12-22T10:30:00-08:00"
     },
     {
       "source": "Google Cloud Blog",
@@ -174,28 +174,25 @@
       "date_only": true
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-151754 \u2014 Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-      "published": "2026-12-17T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "published": "2026-12-25T21:23:47+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-154269 \u2014 Drupal Core: Drupal Core Missing Authorization Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-      "published": "2026-12-17T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "published": "2026-12-25T12:23:34+05:30"
     },
     {
-      "source": "CISA KEV",
-      "category": "Actively Exploited",
-      "title": "CVE-2026-133146 \u2014 Ping Identity PingAM: Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-      "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-      "published": "2026-12-17T12:00:00+00:00",
-      "date_only": true
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "published": "2026-12-24T21:32:30+05:30"
     },
     {
       "source": "The Hacker News",
@@ -217,41 +214,6 @@
       "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
       "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
       "published": "2026-12-24T01:06:16+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "published": "2026-12-23T22:20:51+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "published": "2026-12-23T21:39:00+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "published": "2026-12-23T15:30:46+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "published": "2026-12-23T13:36:55+05:30"
-    },
-    {
-      "source": "Snyk",
-      "category": "AppSec",
-      "title": "Machine-Speed Attacks Need Machine-Speed Defense: Snyk Partners with CMU CyLab",
-      "link": "https://snyk.io/blog/snyk-partners-with-cmu-cylab/",
-      "published": "2026-12-23T04:00:00+00:00"
     }
   ],
   "meetups": [],
