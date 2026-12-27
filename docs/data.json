@@ -1,27 +1,6 @@
 {
-  "generated_at": "2026-12-26T16:45:41.046772+00:00",
+  "generated_at": "2026-12-27T17:15:41.851485+00:00",
   "devops": [
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "When can you retire a signing algorithm?",
-      "link": "https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/",
-      "published": "2026-12-25T12:30:00+00:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "When OpenTelemetry context survives a message broker, and when it doesn\u2019t",
-      "link": "https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/",
-      "published": "2026-12-25T12:00:00+00:00"
-    },
-    {
-      "source": "CNCF Blog",
-      "category": "Cloud Native",
-      "title": "How to build your own DBaaS",
-      "link": "https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/",
-      "published": "2026-12-24T20:24:41+00:00"
-    },
     {
       "source": "Google Cloud Blog",
       "category": "Cloud",
@@ -85,20 +64,6 @@
       "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
       "published": "2026-12-22T12:00:00+00:00",
       "date_only": true
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "published": "2026-12-25T21:23:47+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "published": "2026-12-25T12:23:34+05:30"
     }
   ],
   "meetups": [],
