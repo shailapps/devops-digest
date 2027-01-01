@@ -1,26 +1,19 @@
 {
-  "generated_at": "2026-12-31T18:22:54.319186+00:00",
+  "generated_at": "2027-01-01T18:42:39.446553+00:00",
   "devops": [
+    {
+      "source": "Kubernetes Blog",
+      "category": "Cloud Native",
+      "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+      "link": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+      "published": "2026-12-31T10:30:00-08:00"
+    },
     {
       "source": "CNCF Blog",
       "category": "Cloud Native",
       "title": "Pull once, serve every replica: faster vLLM model loading with MatrixHub",
       "link": "https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/",
       "published": "2026-12-30T21:45:28+00:00"
-    },
-    {
-      "source": "Docker Blog",
-      "category": "Cloud Native",
-      "title": "6 Best Tools to Pair with Claude Code",
-      "link": "https://www.docker.com/blog/best-tools-claude-code/",
-      "published": "2026-12-30T16:00:00+00:00"
-    },
-    {
-      "source": "Kubernetes Blog",
-      "category": "Cloud Native",
-      "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
-      "link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
-      "published": "2026-12-29T10:30:00-08:00"
     },
     {
       "source": "Google Cloud Blog",
@@ -169,6 +162,27 @@
     {
       "source": "The Hacker News",
       "category": "Threats",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "published": "2027-01-01T12:32:29+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "published": "2027-01-01T11:17:13+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "published": "2027-01-01T07:33:26+05:30"
+    },
+    {
+      "source": "The Hacker News",
+      "category": "Threats",
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
       "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
       "published": "2026-12-31T20:47:26+05:30"
@@ -186,55 +200,6 @@
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
       "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
       "published": "2026-12-31T14:18:35+05:30"
-    },
-    {
-      "source": "GitHub Security Blog",
-      "category": "Supply Chain",
-      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
-      "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
-      "published": "2026-12-30T16:00:00+00:00"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "published": "2026-12-30T20:48:58+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "published": "2026-12-30T20:37:26+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "published": "2026-12-30T10:48:45+05:30"
-    },
-    {
-      "source": "The Hacker News",
-      "category": "Threats",
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "published": "2026-12-30T08:08:42+05:30"
-    },
-    {
-      "source": "Snyk",
-      "category": "AppSec",
-      "title": "The Proof Is in the Pudding: The Best of Snyk Content in 2026",
-      "link": "https://snyk.io/blog/best-of-snyk-content-2026-proof-is-in-the-pudding/",
-      "published": "2026-12-30T00:00:00+00:00"
-    },
-    {
-      "source": "OpenSSF",
-      "category": "Supply Chain",
-      "title": "OpenSSF Newsletter \u2013 December 2026",
-      "link": "https://openssf.org/newsletter/2026/12/29/openssf-newsletter-december-2026/",
-      "published": "2026-12-29T23:31:44+00:00"
     }
   ],
   "meetups": [],
